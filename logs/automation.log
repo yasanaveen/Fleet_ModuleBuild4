@@ -1,0 +1,150 @@
+2026-07-03 09:29:41 INFO  Tc_0004AddNewMeterTestclass:36 - open application URL...
+2026-07-03 09:29:41 INFO  Tc_0004AddNewMeterTestclass:41 - entered username and password and clicked on login button..
+2026-07-03 09:29:41 INFO  Tc_0004AddNewMeterTestclass:13 - ========== Add Meter Test Case Started ==========
+2026-07-03 09:29:42 INFO  Tc_0004AddNewMeterTestclass:17 - Clicked on 'Fleet' module.
+2026-07-03 09:29:42 INFO  Tc_0004AddNewMeterTestclass:19 - Clicked on 'Add New' button.
+2026-07-03 09:29:42 INFO  Tc_0004AddNewMeterTestclass:23 - Clicked on 'Add Meter' button.
+2026-07-03 09:29:42 INFO  Tc_0004AddNewMeterTestclass:26 - Entered Meter Name: Meter123
+2026-07-03 09:29:43 INFO  Tc_0004AddNewMeterTestclass:29 - Entered Meter Number: MTR456
+2026-07-03 09:29:43 INFO  Tc_0004AddNewMeterTestclass:32 - Entered Date: 02-07-2026
+2026-07-03 09:29:43 INFO  Tc_0004AddNewMeterTestclass:35 - Entered Meter Purchased Cost: 5000
+2026-07-03 09:29:44 INFO  Tc_0004AddNewMeterTestclass:38 - Entered Initial Reading: 1000
+2026-07-03 09:29:44 INFO  Tc_0004AddNewMeterTestclass:41 - Entered Purchase Order Number: PO78910
+2026-07-03 09:29:44 INFO  Tc_0004AddNewMeterTestclass:44 - Entered Remarks: New meter for vehicle tracking
+2026-07-03 09:29:44 INFO  Tc_0004AddNewMeterTestclass:57 - ========== Add Meter Test Case Completed Successfully ==========
+2026-07-03 09:38:29 INFO  Tc_0004AddNewMeterTestclass:36 - open application URL...
+2026-07-03 09:38:31 INFO  Tc_0004AddNewMeterTestclass:41 - entered username and password and clicked on login button..
+2026-07-03 09:38:31 INFO  Tc_0004AddNewMeterTestclass:13 - ========== Add Meter Test Case Started ==========
+2026-07-03 09:38:32 INFO  Tc_0004AddNewMeterTestclass:17 - Clicked on 'Fleet' module.
+2026-07-03 09:38:32 INFO  Tc_0004AddNewMeterTestclass:19 - Clicked on 'Add New' button.
+2026-07-03 09:38:32 INFO  Tc_0004AddNewMeterTestclass:23 - Clicked on 'Add Meter' button.
+2026-07-03 09:38:32 INFO  Tc_0004AddNewMeterTestclass:26 - Entered Meter Name: Meter123
+2026-07-03 09:38:33 INFO  Tc_0004AddNewMeterTestclass:29 - Entered Meter Number: MTR456
+2026-07-03 09:38:33 INFO  Tc_0004AddNewMeterTestclass:32 - Entered Date: 02-07-2026
+2026-07-03 09:38:33 INFO  Tc_0004AddNewMeterTestclass:35 - Entered Meter Purchased Cost: 5000
+2026-07-03 09:38:33 INFO  Tc_0004AddNewMeterTestclass:38 - Entered Initial Reading: 1000
+2026-07-03 09:38:34 INFO  Tc_0004AddNewMeterTestclass:41 - Entered Purchase Order Number: PO78910
+2026-07-03 09:38:34 INFO  Tc_0004AddNewMeterTestclass:44 - Entered Remarks: New meter for vehicle tracking
+2026-07-03 09:38:34 INFO  Tc_0004AddNewMeterTestclass:59 - Clicked on 'Forward to Approval' button.
+2026-07-03 09:38:34 INFO  Tc_0004AddNewMeterTestclass:63 - ========== Add Meter Test Case Completed Successfully ==========
+2026-07-03 09:44:52 INFO  Tc_0004AddNewMeterTestclass:36 - open application URL...
+2026-07-03 09:44:52 INFO  Tc_0004AddNewMeterTestclass:41 - entered username and password and clicked on login button..
+2026-07-03 09:44:52 INFO  Tc_0004AddNewMeterTestclass:13 - ========== Add Meter Test Case Started ==========
+2026-07-03 09:44:53 INFO  Tc_0004AddNewMeterTestclass:17 - Clicked on 'Fleet' module.
+2026-07-03 09:44:53 INFO  Tc_0004AddNewMeterTestclass:19 - Clicked on 'Add New' button.
+2026-07-03 09:45:25 INFO  Tc_0004AddNewMeterTestclass:36 - open application URL...
+2026-07-03 09:45:27 INFO  Tc_0004AddNewMeterTestclass:41 - entered username and password and clicked on login button..
+2026-07-03 09:45:27 INFO  Tc_0004AddNewMeterTestclass:13 - ========== Add Meter Test Case Started ==========
+2026-07-03 09:45:28 INFO  Tc_0004AddNewMeterTestclass:17 - Clicked on 'Fleet' module.
+2026-07-03 09:45:28 INFO  Tc_0004AddNewMeterTestclass:19 - Clicked on 'Add New' button.
+2026-07-03 09:45:28 INFO  Tc_0004AddNewMeterTestclass:23 - Clicked on 'Add Meter' button.
+2026-07-03 09:45:29 INFO  Tc_0004AddNewMeterTestclass:26 - Entered Meter Name: Meter123
+2026-07-03 09:45:29 INFO  Tc_0004AddNewMeterTestclass:29 - Entered Meter Number: MTR456
+2026-07-03 09:45:29 INFO  Tc_0004AddNewMeterTestclass:32 - Entered Date: 02-07-2026
+2026-07-03 09:45:30 INFO  Tc_0004AddNewMeterTestclass:35 - Entered Meter Purchased Cost: 5000
+2026-07-03 09:45:30 INFO  Tc_0004AddNewMeterTestclass:38 - Entered Initial Reading: 1000
+2026-07-03 09:45:30 INFO  Tc_0004AddNewMeterTestclass:41 - Entered Purchase Order Number: PO78910
+2026-07-03 09:45:30 INFO  Tc_0004AddNewMeterTestclass:44 - Entered Remarks: New meter for vehicle tracking
+2026-07-03 09:45:31 INFO  Tc_0004AddNewMeterTestclass:59 - Clicked on 'Forward to Approval' button.
+2026-07-03 09:45:59 INFO  Tc_0004AddNewMeterTestclass:36 - open application URL...
+2026-07-03 09:45:59 INFO  Tc_0004AddNewMeterTestclass:41 - entered username and password and clicked on login button..
+2026-07-03 09:45:59 INFO  Tc_0004AddNewMeterTestclass:13 - ========== Add Meter Test Case Started ==========
+2026-07-03 09:46:00 INFO  Tc_0004AddNewMeterTestclass:17 - Clicked on 'Fleet' module.
+2026-07-03 09:46:00 INFO  Tc_0004AddNewMeterTestclass:19 - Clicked on 'Add New' button.
+2026-07-03 09:46:55 INFO  Tc_0004AddNewMeterTestclass:36 - open application URL...
+2026-07-03 09:46:55 INFO  Tc_0004AddNewMeterTestclass:41 - entered username and password and clicked on login button..
+2026-07-03 09:46:55 INFO  Tc_0004AddNewMeterTestclass:13 - ========== Add Meter Test Case Started ==========
+2026-07-03 09:46:57 INFO  Tc_0004AddNewMeterTestclass:17 - Clicked on 'Fleet' module.
+2026-07-03 09:46:57 INFO  Tc_0004AddNewMeterTestclass:19 - Clicked on 'Add New' button.
+2026-07-03 09:47:35 INFO  Tc_0004AddNewMeterTestclass:36 - open application URL...
+2026-07-03 09:47:35 INFO  Tc_0004AddNewMeterTestclass:41 - entered username and password and clicked on login button..
+2026-07-03 09:47:36 INFO  Tc_0004AddNewMeterTestclass:13 - ========== Add Meter Test Case Started ==========
+2026-07-03 09:47:36 INFO  Tc_0004AddNewMeterTestclass:17 - Clicked on 'Fleet' module.
+2026-07-03 09:47:36 INFO  Tc_0004AddNewMeterTestclass:19 - Clicked on 'Add New' button.
+2026-07-03 09:47:36 INFO  Tc_0004AddNewMeterTestclass:23 - Clicked on 'Add Meter' button.
+2026-07-03 09:47:37 INFO  Tc_0004AddNewMeterTestclass:26 - Entered Meter Name: Meter123
+2026-07-03 09:47:37 INFO  Tc_0004AddNewMeterTestclass:29 - Entered Meter Number: MTR456
+2026-07-03 09:47:37 INFO  Tc_0004AddNewMeterTestclass:32 - Entered Date: 02-07-2026
+2026-07-03 09:47:38 INFO  Tc_0004AddNewMeterTestclass:35 - Entered Meter Purchased Cost: 5000
+2026-07-03 09:47:38 INFO  Tc_0004AddNewMeterTestclass:38 - Entered Initial Reading: 1000
+2026-07-03 09:47:38 INFO  Tc_0004AddNewMeterTestclass:41 - Entered Purchase Order Number: PO78910
+2026-07-03 09:47:38 INFO  Tc_0004AddNewMeterTestclass:44 - Entered Remarks: New meter for vehicle tracking
+2026-07-03 10:55:36 INFO  Tc_0005AddIncidentTestclass:36 - open application URL...
+2026-07-03 10:55:37 INFO  Tc_0005AddIncidentTestclass:41 - entered username and password and clicked on login button..
+2026-07-03 10:55:37 INFO  Tc_0005AddIncidentTestclass:13 - ========== Add Incident Test Case Started ==========
+2026-07-03 10:55:37 INFO  Tc_0005AddIncidentTestclass:17 - Clicked on 'Fleet' module.
+2026-07-03 10:55:37 INFO  Tc_0005AddIncidentTestclass:19 - Clicked on 'Add New' button.
+2026-07-03 10:55:37 INFO  Tc_0005AddIncidentTestclass:22 - Clicked on 'Add Incident' button.
+2026-07-03 11:01:38 INFO  Tc_0005AddIncidentTestclass:36 - open application URL...
+2026-07-03 11:01:39 INFO  Tc_0005AddIncidentTestclass:41 - entered username and password and clicked on login button..
+2026-07-03 11:01:39 INFO  Tc_0005AddIncidentTestclass:13 - ========== Add Incident Test Case Started ==========
+2026-07-03 11:01:39 INFO  Tc_0005AddIncidentTestclass:17 - Clicked on 'Fleet' module.
+2026-07-03 11:01:39 INFO  Tc_0005AddIncidentTestclass:19 - Clicked on 'Add New' button.
+2026-07-03 11:01:39 INFO  Tc_0005AddIncidentTestclass:22 - Clicked on 'Add Incident' button.
+2026-07-03 11:05:53 INFO  Tc_0005AddIncidentTestclass:36 - open application URL...
+2026-07-03 11:05:54 INFO  Tc_0005AddIncidentTestclass:41 - entered username and password and clicked on login button..
+2026-07-03 11:05:54 INFO  Tc_0005AddIncidentTestclass:13 - ========== Add Incident Test Case Started ==========
+2026-07-03 11:05:54 INFO  Tc_0005AddIncidentTestclass:17 - Clicked on 'Fleet' module.
+2026-07-03 11:05:54 INFO  Tc_0005AddIncidentTestclass:19 - Clicked on 'Add New' button.
+2026-07-03 11:05:54 INFO  Tc_0005AddIncidentTestclass:22 - Clicked on 'Add Incident' button.
+2026-07-03 11:05:55 INFO  Tc_0005AddIncidentTestclass:24 - Selected Branch: VASUDHA BHAVAN MADINAGUDA DAYS
+2026-07-03 11:13:03 INFO  Tc_0005AddIncidentTestclass:36 - open application URL...
+2026-07-03 11:13:04 INFO  Tc_0005AddIncidentTestclass:41 - entered username and password and clicked on login button..
+2026-07-03 11:13:04 INFO  Tc_0005AddIncidentTestclass:14 - ========== Add Incident Test Case Started ==========
+2026-07-03 11:13:04 INFO  Tc_0005AddIncidentTestclass:17 - Clicked on 'Fleet' module.
+2026-07-03 11:13:05 INFO  Tc_0005AddIncidentTestclass:19 - Clicked on 'Add New' button.
+2026-07-03 11:13:05 INFO  Tc_0005AddIncidentTestclass:22 - Clicked on 'Add Incident' button.
+2026-07-03 11:13:05 INFO  Tc_0005AddIncidentTestclass:24 - Selected Branch: VASUDHA BHAVAN MADINAGUDA DAYS
+2026-07-03 11:13:06 INFO  Tc_0005AddIncidentTestclass:26 - Selected Vehicle: TS 09 AB 5555
+2026-07-03 11:44:39 INFO  Tc_0005AddIncidentTestclass:36 - open application URL...
+2026-07-03 11:44:39 INFO  Tc_0005AddIncidentTestclass:41 - entered username and password and clicked on login button..
+2026-07-03 11:44:39 INFO  Tc_0005AddIncidentTestclass:14 - ========== Add Incident Test Case Started ==========
+2026-07-03 11:44:40 INFO  Tc_0005AddIncidentTestclass:17 - Clicked on 'Fleet' module.
+2026-07-03 11:44:40 INFO  Tc_0005AddIncidentTestclass:19 - Clicked on 'Add New' button.
+2026-07-03 11:44:40 INFO  Tc_0005AddIncidentTestclass:22 - Clicked on 'Add Incident' button.
+2026-07-03 11:44:40 INFO  Tc_0005AddIncidentTestclass:24 - Selected Branch: VASUDHA BHAVAN MADINAGUDA DAYS
+2026-07-03 11:44:41 INFO  Tc_0005AddIncidentTestclass:26 - Selected Vehicle: TS 09 AB 5555
+2026-07-03 11:44:41 INFO  Tc_0005AddIncidentTestclass:28 - Selected Incident Type: PARTY ACCIDENT
+2026-07-03 11:46:55 INFO  Tc_0005AddIncidentTestclass:36 - open application URL...
+2026-07-03 11:46:56 INFO  Tc_0005AddIncidentTestclass:41 - entered username and password and clicked on login button..
+2026-07-03 11:46:56 INFO  Tc_0005AddIncidentTestclass:14 - ========== Add Incident Test Case Started ==========
+2026-07-03 11:46:56 INFO  Tc_0005AddIncidentTestclass:17 - Clicked on 'Fleet' module.
+2026-07-03 11:46:56 INFO  Tc_0005AddIncidentTestclass:19 - Clicked on 'Add New' button.
+2026-07-03 11:46:57 INFO  Tc_0005AddIncidentTestclass:22 - Clicked on 'Add Incident' button.
+2026-07-03 11:46:57 INFO  Tc_0005AddIncidentTestclass:24 - Selected Branch: VASUDHA BHAVAN MADINAGUDA DAYS
+2026-07-03 11:46:57 INFO  Tc_0005AddIncidentTestclass:26 - Selected Vehicle: TS 09 AB 5555
+2026-07-03 11:46:58 INFO  Tc_0005AddIncidentTestclass:28 - Selected Incident Type: PARTY ACCIDENT
+2026-07-03 11:46:58 INFO  Tc_0005AddIncidentTestclass:30 - Selected Incident Severity: High
+2026-07-03 11:50:17 INFO  Tc_0005AddIncidentTestclass:36 - open application URL...
+2026-07-03 11:50:17 INFO  Tc_0005AddIncidentTestclass:41 - entered username and password and clicked on login button..
+2026-07-03 11:50:17 INFO  Tc_0005AddIncidentTestclass:14 - ========== Add Incident Test Case Started ==========
+2026-07-03 11:50:17 INFO  Tc_0005AddIncidentTestclass:17 - Clicked on 'Fleet' module.
+2026-07-03 11:50:18 INFO  Tc_0005AddIncidentTestclass:19 - Clicked on 'Add New' button.
+2026-07-03 11:50:18 INFO  Tc_0005AddIncidentTestclass:22 - Clicked on 'Add Incident' button.
+2026-07-03 11:50:18 INFO  Tc_0005AddIncidentTestclass:24 - Selected Branch: VASUDHA BHAVAN MADINAGUDA DAYS
+2026-07-03 11:50:19 INFO  Tc_0005AddIncidentTestclass:26 - Selected Vehicle: TS 09 AB 5555
+2026-07-03 11:50:19 INFO  Tc_0005AddIncidentTestclass:28 - Selected Incident Type: PARTY ACCIDENT
+2026-07-03 11:50:19 INFO  Tc_0005AddIncidentTestclass:30 - Selected Incident Severity: High
+2026-07-03 11:50:19 INFO  Tc_0005AddIncidentTestclass:32 - Entered Incident Location: Madinaguda
+2026-07-03 11:50:48 INFO  Tc_0005AddIncidentTestclass:36 - open application URL...
+2026-07-03 11:50:48 INFO  Tc_0005AddIncidentTestclass:41 - entered username and password and clicked on login button..
+2026-07-03 11:50:48 INFO  Tc_0005AddIncidentTestclass:14 - ========== Add Incident Test Case Started ==========
+2026-07-03 11:50:49 INFO  Tc_0005AddIncidentTestclass:17 - Clicked on 'Fleet' module.
+2026-07-03 11:50:49 INFO  Tc_0005AddIncidentTestclass:19 - Clicked on 'Add New' button.
+2026-07-03 11:51:06 INFO  Tc_0005AddIncidentTestclass:36 - open application URL...
+2026-07-03 11:51:07 INFO  Tc_0005AddIncidentTestclass:41 - entered username and password and clicked on login button..
+2026-07-03 11:51:07 INFO  Tc_0005AddIncidentTestclass:14 - ========== Add Incident Test Case Started ==========
+2026-07-03 11:51:07 INFO  Tc_0005AddIncidentTestclass:17 - Clicked on 'Fleet' module.
+2026-07-03 11:51:08 INFO  Tc_0005AddIncidentTestclass:19 - Clicked on 'Add New' button.
+2026-07-03 11:51:08 INFO  Tc_0005AddIncidentTestclass:22 - Clicked on 'Add Incident' button.
+2026-07-03 11:52:19 INFO  Tc_0005AddIncidentTestclass:36 - open application URL...
+2026-07-03 11:52:19 INFO  Tc_0005AddIncidentTestclass:41 - entered username and password and clicked on login button..
+2026-07-03 11:52:19 INFO  Tc_0005AddIncidentTestclass:14 - ========== Add Incident Test Case Started ==========
+2026-07-03 11:52:20 INFO  Tc_0005AddIncidentTestclass:17 - Clicked on 'Fleet' module.
+2026-07-03 11:52:20 INFO  Tc_0005AddIncidentTestclass:19 - Clicked on 'Add New' button.
+2026-07-03 11:52:20 INFO  Tc_0005AddIncidentTestclass:22 - Clicked on 'Add Incident' button.
+2026-07-03 11:52:22 INFO  Tc_0005AddIncidentTestclass:24 - Selected Branch: VASUDHA BHAVAN MADINAGUDA DAYS
+2026-07-03 11:52:23 INFO  Tc_0005AddIncidentTestclass:26 - Selected Vehicle: TS 09 AB 5555
+2026-07-03 11:52:23 INFO  Tc_0005AddIncidentTestclass:28 - Selected Incident Type: PARTY ACCIDENT
+2026-07-03 11:52:23 INFO  Tc_0005AddIncidentTestclass:30 - Selected Incident Severity: High
+2026-07-03 11:52:23 INFO  Tc_0005AddIncidentTestclass:32 - Entered Incident Location: Madinaguda
